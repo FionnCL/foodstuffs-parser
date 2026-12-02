@@ -1,3 +1,7 @@
+# Foreword
+
+The matching and deduplication section covers the actual CLI tool, which is the only functional part of this project. Additionally, the Considerations section covers a few of the decisions around implementation that I encountered when developing this application using Claude CLI. My main methodology for Agentic Engineering was fully fledged, Test Driven Development. This includes 100% Code Coverage enforcement, and 440+ tests! This ensures that less time needs to be spent reviewing actual code, and more time can be spent reviewing the results, and test content to determine the correctness and reliability of the program. Other than the two sections mentioned above, the rest of this document hypothesises how this program would be used in a larger, production setting. It is assumed the output of this web-crawler would be paired with a scheduler, an LLM, alongside other infrastructure to send this analysis to any users in the form of a digest. Realistically, the output data from this CLI could also be utilised by an LLM to detect possible trends in the market by comparing the volume of a certain product across several days/weeks.
+
 # New-product detection: design
 
 Every night we read about 2,000 retailer, distributor and brand sources. We find listings we haven't seen before,
@@ -177,6 +181,7 @@ To build it, I'd add:
 
 Decisions made while building this, from my own direction and from AI suggestions I accepted:
 
+- **AI Contribution:** 100% of the code and documentation (minus a few lines in the documentation), were written using Claude CLI.
 - **Scope:** about 2–3 hours, so an honest, partial solution with documented next steps.
 - **Rigorous testing from the start:**
   - 100% coverage enforced **per file**.
