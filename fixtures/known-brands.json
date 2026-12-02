@@ -1,0 +1,59 @@
+[
+  {
+    "brandId": "b-oatly",
+    "name": "Oatly",
+    "aliases": [
+      "Oatly AB"
+    ]
+  },
+  {
+    "brandId": "b-barrys",
+    "name": "Barry's Tea",
+    "aliases": [
+      "Barrys",
+      "Barry's Tea Ltd"
+    ]
+  },
+  {
+    "brandId": "b-ballymaloe",
+    "name": "Ballymaloe",
+    "aliases": [
+      "Ballymaloe Foods"
+    ]
+  },
+  {
+    "brandId": "b-keoghs",
+    "name": "Keogh's",
+    "aliases": [
+      "Keoghs",
+      "Keogh's Farm"
+    ]
+  },
+  {
+    "brandId": "b-tayto",
+    "name": "Tayto",
+    "aliases": []
+  },
+  {
+    "brandId": "b-glenisk",
+    "name": "Glenisk",
+    "aliases": [
+      "Glenisk Ltd"
+    ]
+  },
+  {
+    "brandId": "b-cullysully",
+    "name": "Cully & Sully",
+    "aliases": [
+      "Cully&Sully"
+    ]
+  },
+  {
+    "brandId": "b-wildbay",
+    "name": "Wild Bay",
+    "aliases": [
+      "Wild Bay Booch Co.",
+      "Wild Bay Booch Co"
+    ]
+  }
+]

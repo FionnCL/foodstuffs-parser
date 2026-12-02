@@ -1,0 +1,28 @@
+[
+  {
+    "customerId": "c-1",
+    "name": "Liffey Caf\u00e9s (coffee chain)",
+    "interests": [
+      "plant-based milk",
+      "hot beverages",
+      "bakery"
+    ]
+  },
+  {
+    "customerId": "c-2",
+    "name": "Atlantic Convenience Stores",
+    "interests": [
+      "snacks",
+      "soft drinks",
+      "impulse"
+    ]
+  },
+  {
+    "customerId": "c-3",
+    "name": "Harbour Hotels F&B",
+    "interests": [
+      "breakfast",
+      "premium Irish producers"
+    ]
+  }
+]

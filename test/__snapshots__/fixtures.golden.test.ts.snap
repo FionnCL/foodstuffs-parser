@@ -1,0 +1,597 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`2026-10-02 snapshot > matches the recorded output exactly 1`] = `
+{
+  "products": [
+    {
+      "brand": {
+        "brandId": "b-ballymaloe",
+        "name": "Ballymaloe",
+        "status": "known",
+      },
+      "categories": [
+        "Ambient",
+      ],
+      "listings": [
+        {
+          "category": null,
+          "extractedVia": "dom-heuristic",
+          "id": "fc-1002",
+          "pack": "310g",
+          "price": {
+            "amount": 4.19,
+            "basis": "unit",
+            "currency": "EUR",
+          },
+          "role": "base",
+          "source": "retailer-a-freshcart",
+          "title": "Ballymaloe Original Relish",
+          "url": null,
+        },
+        {
+          "category": "Ambient",
+          "extractedVia": "feed",
+          "id": "DW-58",
+          "pack": "310g",
+          "price": {
+            "amount": 18.5,
+            "basis": "case",
+            "caseQty": 6,
+            "currency": "EUR",
+          },
+          "role": "base",
+          "source": "retailer-b-dublinwholesale",
+          "title": "BALLYMALOE RELISH ORIG 310G",
+          "url": null,
+        },
+      ],
+      "name": "Ballymaloe Original Relish",
+      "productId": "ballymaloe--original-relish",
+      "sources": [
+        "retailer-a-freshcart",
+        "retailer-b-dublinwholesale",
+      ],
+    },
+    {
+      "brand": {
+        "brandId": "b-barrys",
+        "name": "Barry's Tea",
+        "status": "known",
+      },
+      "categories": [
+        "Hot Bev",
+      ],
+      "listings": [
+        {
+          "category": null,
+          "extractedVia": "dom-heuristic",
+          "id": "fc-1003",
+          "pack": "250g / 80 pcs",
+          "price": {
+            "amount": 4.49,
+            "basis": "unit",
+            "currency": "EUR",
+          },
+          "role": "base",
+          "source": "retailer-a-freshcart",
+          "title": "Barry's Gold Blend Tea 80s",
+          "url": null,
+        },
+        {
+          "category": "Hot Bev",
+          "extractedVia": "feed",
+          "id": "DW-56",
+          "pack": "80 pcs",
+          "price": {
+            "amount": 21,
+            "basis": "case",
+            "caseQty": 6,
+            "currency": "EUR",
+          },
+          "role": "base",
+          "source": "retailer-b-dublinwholesale",
+          "title": "BARRYS TEA GOLD 80 BAGS",
+          "url": null,
+        },
+      ],
+      "name": "Barry's Gold Blend Tea 80s",
+      "productId": "barrys-tea--blend-gold",
+      "sources": [
+        "retailer-a-freshcart",
+        "retailer-b-dublinwholesale",
+      ],
+    },
+    {
+      "brand": {
+        "name": "Clonakilty Food Co",
+        "status": "unknown",
+      },
+      "categories": [
+        "Chilled Meat",
+      ],
+      "listings": [
+        {
+          "category": "Chilled Meat",
+          "extractedVia": "feed",
+          "id": "DW-73",
+          "pack": "200g",
+          "price": {
+            "amount": 21.5,
+            "basis": "case",
+            "caseQty": 10,
+            "currency": "EUR",
+          },
+          "role": "base",
+          "source": "retailer-b-dublinwholesale",
+          "title": "CLONAKILTY BLACK PUDDING SLICES 200G",
+          "url": null,
+        },
+      ],
+      "name": "Clonakilty Black Pudding Slices 200g",
+      "productId": "clonakilty-food-co--black-pudding-slice",
+      "sources": [
+        "retailer-b-dublinwholesale",
+      ],
+    },
+    {
+      "brand": {
+        "brandId": "b-cullysully",
+        "name": "Cully & Sully",
+        "status": "known",
+      },
+      "categories": [
+        "Chilled",
+      ],
+      "listings": [
+        {
+          "category": null,
+          "extractedVia": "dom-heuristic",
+          "id": "fc-1007",
+          "pack": "400g",
+          "price": {
+            "amount": 3.49,
+            "basis": "unit",
+            "currency": "EUR",
+          },
+          "role": "base",
+          "source": "retailer-a-freshcart",
+          "title": "Cully & Sully Hearty Leek & Potato Soup",
+          "url": null,
+        },
+        {
+          "category": "Chilled",
+          "extractedVia": "feed",
+          "id": "DW-59",
+          "pack": "400g",
+          "price": {
+            "amount": 20,
+            "basis": "case",
+            "caseQty": 8,
+            "currency": "EUR",
+          },
+          "role": "base",
+          "source": "retailer-b-dublinwholesale",
+          "title": "CULLY&SULLY LEEK POTATO 400G",
+          "url": null,
+        },
+      ],
+      "name": "Cully & Sully Hearty Leek & Potato Soup",
+      "productId": "cully-and-sully--hearty-leek-potato-soup",
+      "sources": [
+        "retailer-a-freshcart",
+        "retailer-b-dublinwholesale",
+      ],
+    },
+    {
+      "brand": {
+        "name": "Fuel10K",
+        "status": "unknown",
+      },
+      "categories": [],
+      "listings": [
+        {
+          "category": null,
+          "extractedVia": "dom-heuristic",
+          "id": "fc-1011",
+          "pack": "55g",
+          "price": {
+            "amount": 1.99,
+            "basis": "unit",
+            "currency": "EUR",
+          },
+          "role": "base",
+          "source": "retailer-a-freshcart",
+          "title": "Protein Bar Salted Caramel",
+          "url": null,
+        },
+      ],
+      "name": "Protein Bar Salted Caramel",
+      "productId": "fuel10k--bar-caramel-protein-salted",
+      "sources": [
+        "retailer-a-freshcart",
+      ],
+    },
+    {
+      "brand": {
+        "brandId": "b-glenisk",
+        "name": "Glenisk",
+        "status": "known",
+      },
+      "categories": [
+        "Chilled",
+      ],
+      "listings": [
+        {
+          "category": null,
+          "extractedVia": "dom-heuristic",
+          "id": "fc-1006",
+          "pack": "500g",
+          "price": {
+            "amount": 2.69,
+            "basis": "unit",
+            "currency": "EUR",
+          },
+          "role": "base",
+          "source": "retailer-a-freshcart",
+          "title": "Glenisk Organic Greek Style Natural Yogurt",
+          "url": null,
+        },
+        {
+          "category": "Chilled",
+          "extractedVia": "feed",
+          "id": "DW-57",
+          "pack": "500g",
+          "price": {
+            "amount": 12.9,
+            "basis": "case",
+            "caseQty": 6,
+            "currency": "EUR",
+          },
+          "role": "base",
+          "source": "retailer-b-dublinwholesale",
+          "title": "GLENISK GREEK STYLE NAT 500G",
+          "url": null,
+        },
+      ],
+      "name": "Glenisk Organic Greek Style Natural Yogurt",
+      "productId": "glenisk--greek-natural-organic-style-yogurt",
+      "sources": [
+        "retailer-a-freshcart",
+        "retailer-b-dublinwholesale",
+      ],
+    },
+    {
+      "brand": {
+        "brandId": "b-keoghs",
+        "name": "Keogh's",
+        "status": "known",
+      },
+      "categories": [],
+      "listings": [
+        {
+          "category": null,
+          "extractedVia": "dom-heuristic",
+          "id": "fc-1004",
+          "pack": "125g",
+          "price": {
+            "amount": 2.25,
+            "basis": "unit",
+            "currency": "EUR",
+          },
+          "role": "base",
+          "source": "retailer-a-freshcart",
+          "title": "Keogh's Atlantic Sea Salt & Irish Cider Vinegar Crisps",
+          "url": null,
+        },
+      ],
+      "name": "Keogh's Atlantic Sea Salt & Irish Cider Vinegar Crisps",
+      "productId": "keoghs--atlantic-cider-crisp-irish-salt-sea-vinegar",
+      "sources": [
+        "retailer-a-freshcart",
+      ],
+    },
+    {
+      "brand": {
+        "brandId": "b-keoghs",
+        "name": "Keogh's",
+        "status": "known",
+      },
+      "categories": [
+        "Snacks",
+      ],
+      "listings": [
+        {
+          "category": null,
+          "extractedVia": "dom-heuristic",
+          "id": "fc-1010",
+          "pack": "125g",
+          "price": {
+            "amount": 2.25,
+            "basis": "unit",
+            "currency": "EUR",
+          },
+          "role": "base",
+          "source": "retailer-a-freshcart",
+          "title": "Keogh's Smoky Rasher Crisps",
+          "url": null,
+        },
+        {
+          "category": "Snacks",
+          "extractedVia": "feed",
+          "id": "DW-72",
+          "pack": "125g",
+          "price": {
+            "amount": 19.2,
+            "basis": "case",
+            "caseQty": 12,
+            "currency": "EUR",
+          },
+          "role": "base",
+          "source": "retailer-b-dublinwholesale",
+          "title": "KEOGHS CRISPS SMOKY RASHER 125G",
+          "url": null,
+        },
+      ],
+      "name": "Keogh's Smoky Rasher Crisps",
+      "productId": "keoghs--crisp-rasher-smoky",
+      "sources": [
+        "retailer-a-freshcart",
+        "retailer-b-dublinwholesale",
+      ],
+    },
+    {
+      "brand": {
+        "brandId": "b-oatly",
+        "name": "Oatly",
+        "status": "known",
+      },
+      "categories": [
+        "Dairy Alt",
+      ],
+      "listings": [
+        {
+          "category": null,
+          "extractedVia": "dom-heuristic",
+          "id": "fc-1001",
+          "pack": "1L",
+          "price": {
+            "amount": 2.79,
+            "basis": "unit",
+            "currency": "EUR",
+          },
+          "role": "base",
+          "source": "retailer-a-freshcart",
+          "title": "Oatly Oat Drink Barista Edition",
+          "url": null,
+        },
+        {
+          "category": null,
+          "extractedVia": "dom-heuristic",
+          "id": "fc-1008",
+          "pack": "6 x 1L",
+          "price": {
+            "amount": 15.99,
+            "basis": "unit",
+            "currency": "EUR",
+          },
+          "role": "variant",
+          "source": "retailer-a-freshcart",
+          "title": "Oatly Oat Drink Barista Edition 6x1L Case",
+          "url": null,
+          "variantKind": "multipack",
+        },
+        {
+          "category": "Dairy Alt",
+          "extractedVia": "feed",
+          "id": "DW-55",
+          "pack": "1L",
+          "price": {
+            "amount": 24.6,
+            "basis": "case",
+            "caseQty": 12,
+            "currency": "EUR",
+          },
+          "role": "base",
+          "source": "retailer-b-dublinwholesale",
+          "title": "OATLY BARISTA OAT 1LTR",
+          "url": null,
+        },
+      ],
+      "name": "Oatly Oat Drink Barista Edition",
+      "productId": "oatly--barista-drink-edition-oat",
+      "sources": [
+        "retailer-a-freshcart",
+        "retailer-b-dublinwholesale",
+      ],
+    },
+    {
+      "brand": {
+        "brandId": "b-wildbay",
+        "name": "Wild Bay",
+        "status": "known",
+      },
+      "categories": [],
+      "listings": [
+        {
+          "category": null,
+          "extractedVia": "json-ld",
+          "id": "wb-ginger",
+          "pack": "330ml",
+          "price": {
+            "amount": 2.79,
+            "basis": "unit",
+            "currency": "EUR",
+          },
+          "role": "base",
+          "source": "brand-c-wildbay",
+          "title": "Wild Bay Ginger & Lemon Kombucha",
+          "url": "https://wildbay.example/products/wb-ginger",
+        },
+      ],
+      "name": "Wild Bay Ginger & Lemon Kombucha",
+      "productId": "wild-bay--ginger-kombucha-lemon",
+      "sources": [
+        "brand-c-wildbay",
+      ],
+    },
+    {
+      "brand": {
+        "brandId": "b-wildbay",
+        "name": "Wild Bay",
+        "status": "known",
+      },
+      "categories": [],
+      "listings": [
+        {
+          "category": null,
+          "extractedVia": "json-ld",
+          "id": "wb-raspberry",
+          "pack": "330ml",
+          "price": {
+            "amount": 2.79,
+            "basis": "unit",
+            "currency": "EUR",
+          },
+          "role": "base",
+          "source": "brand-c-wildbay",
+          "title": "Wild Bay Raspberry & Hibiscus Kombucha",
+          "url": "https://wildbay.example/products/wb-raspberry",
+        },
+      ],
+      "name": "Wild Bay Raspberry & Hibiscus Kombucha",
+      "productId": "wild-bay--hibiscus-kombucha-raspberry",
+      "sources": [
+        "brand-c-wildbay",
+      ],
+    },
+    {
+      "brand": {
+        "brandId": "b-wildbay",
+        "name": "Wild Bay",
+        "status": "known",
+      },
+      "categories": [
+        "Soft Drinks",
+      ],
+      "listings": [
+        {
+          "category": null,
+          "extractedVia": "json-ld",
+          "id": "wb-mango",
+          "pack": "330ml",
+          "price": {
+            "amount": 2.79,
+            "basis": "unit",
+            "currency": "EUR",
+          },
+          "role": "base",
+          "source": "brand-c-wildbay",
+          "title": "Wild Bay Mango & Passionfruit Kombucha",
+          "url": "https://wildbay.example/products/wb-mango",
+        },
+        {
+          "category": null,
+          "extractedVia": "json-ld",
+          "id": "wb-mango-4pk",
+          "pack": "4 x 330ml",
+          "price": {
+            "amount": 9.99,
+            "basis": "unit",
+            "currency": "EUR",
+          },
+          "role": "variant",
+          "source": "brand-c-wildbay",
+          "title": "Wild Bay Mango & Passionfruit Kombucha 4 Pack",
+          "url": "https://wildbay.example/products/wb-mango-4pk",
+          "variantKind": "multipack",
+        },
+        {
+          "category": null,
+          "extractedVia": "dom-heuristic",
+          "id": "fc-1009",
+          "pack": "330ml",
+          "price": {
+            "amount": 2.99,
+            "basis": "unit",
+            "currency": "EUR",
+          },
+          "role": "base",
+          "source": "retailer-a-freshcart",
+          "title": "Tropical Mango & Passionfruit Kombucha",
+          "url": null,
+        },
+        {
+          "category": "Soft Drinks",
+          "extractedVia": "feed",
+          "id": "DW-71",
+          "pack": "330ml",
+          "price": {
+            "amount": 22.8,
+            "basis": "case",
+            "caseQty": 12,
+            "currency": "EUR",
+          },
+          "role": "base",
+          "source": "retailer-b-dublinwholesale",
+          "title": "WILD BAY KOMBUCHA MANGO PASSION 330ML",
+          "url": null,
+        },
+      ],
+      "name": "Wild Bay Mango & Passionfruit Kombucha",
+      "productId": "wild-bay--kombucha-mango-passionfruit",
+      "sources": [
+        "brand-c-wildbay",
+        "retailer-a-freshcart",
+        "retailer-b-dublinwholesale",
+      ],
+    },
+  ],
+  "review": [],
+  "snapshot": "2026-10-02",
+  "sources": {
+    "brand-c-wildbay": {
+      "extractedVia": {
+        "json-ld": 4,
+      },
+      "listings": 4,
+      "warnings": 0,
+    },
+    "retailer-a-freshcart": {
+      "extractedVia": {
+        "dom-heuristic": 10,
+      },
+      "listings": 10,
+      "warnings": 0,
+    },
+    "retailer-b-dublinwholesale": {
+      "extractedVia": {
+        "feed": 8,
+      },
+      "listings": 8,
+      "warnings": 0,
+    },
+  },
+  "summary": {
+    "listings": 22,
+    "products": 12,
+    "reviewItems": 0,
+    "unknownBrands": 2,
+    "variantListings": 2,
+  },
+  "unknownBrands": [
+    {
+      "name": "Clonakilty Food Co",
+      "productIds": [
+        "clonakilty-food-co--black-pudding-slice",
+      ],
+    },
+    {
+      "name": "Fuel10K",
+      "productIds": [
+        "fuel10k--bar-caramel-protein-salted",
+      ],
+    },
+  ],
+  "warnings": [],
+}
+`;

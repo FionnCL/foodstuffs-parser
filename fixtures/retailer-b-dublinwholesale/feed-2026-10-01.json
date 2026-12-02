@@ -1,0 +1,50 @@
+{
+  "generated": "2026-10-01T03:00:00Z",
+  "products": [
+    {
+      "id": "DW-55",
+      "title": "OATLY BARISTA OAT 1LTR",
+      "manufacturer": "Oatly AB",
+      "unit": "1 ltr",
+      "case_qty": 12,
+      "trade_price_eur": 24.6,
+      "cat": "Dairy Alt"
+    },
+    {
+      "id": "DW-56",
+      "title": "BARRYS TEA GOLD 80 BAGS",
+      "manufacturer": "Barry's Tea Ltd",
+      "unit": "80s",
+      "case_qty": 6,
+      "trade_price_eur": 21.0,
+      "cat": "Hot Bev"
+    },
+    {
+      "id": "DW-57",
+      "title": "GLENISK GREEK STYLE NAT 500G",
+      "manufacturer": "Glenisk Ltd",
+      "unit": "500g",
+      "case_qty": 6,
+      "trade_price_eur": 12.9,
+      "cat": "Chilled"
+    },
+    {
+      "id": "DW-58",
+      "title": "BALLYMALOE RELISH ORIG 310G",
+      "manufacturer": "Ballymaloe Foods",
+      "unit": "310g",
+      "case_qty": 6,
+      "trade_price_eur": 18.5,
+      "cat": "Ambient"
+    },
+    {
+      "id": "DW-59",
+      "title": "CULLY&SULLY LEEK POTATO 400G",
+      "manufacturer": "Cully & Sully",
+      "unit": "400g",
+      "case_qty": 8,
+      "trade_price_eur": 20.0,
+      "cat": "Chilled"
+    }
+  ]
+}

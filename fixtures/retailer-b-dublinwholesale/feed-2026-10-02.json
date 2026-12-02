@@ -1,0 +1,77 @@
+{
+  "generated": "2026-10-02T03:00:00Z",
+  "products": [
+    {
+      "id": "DW-55",
+      "title": "OATLY BARISTA OAT 1LTR",
+      "manufacturer": "Oatly AB",
+      "unit": "1 ltr",
+      "case_qty": 12,
+      "trade_price_eur": 24.6,
+      "cat": "Dairy Alt"
+    },
+    {
+      "id": "DW-56",
+      "title": "BARRYS TEA GOLD 80 BAGS",
+      "manufacturer": "Barry's Tea Ltd",
+      "unit": "80s",
+      "case_qty": 6,
+      "trade_price_eur": 21.0,
+      "cat": "Hot Bev"
+    },
+    {
+      "id": "DW-57",
+      "title": "GLENISK GREEK STYLE NAT 500G",
+      "manufacturer": "Glenisk Ltd",
+      "unit": "500g",
+      "case_qty": 6,
+      "trade_price_eur": 12.9,
+      "cat": "Chilled"
+    },
+    {
+      "id": "DW-58",
+      "title": "BALLYMALOE RELISH ORIG 310G",
+      "manufacturer": "Ballymaloe Foods",
+      "unit": "310g",
+      "case_qty": 6,
+      "trade_price_eur": 18.5,
+      "cat": "Ambient"
+    },
+    {
+      "id": "DW-59",
+      "title": "CULLY&SULLY LEEK POTATO 400G",
+      "manufacturer": "Cully & Sully",
+      "unit": "400g",
+      "case_qty": 8,
+      "trade_price_eur": 20.0,
+      "cat": "Chilled"
+    },
+    {
+      "id": "DW-71",
+      "title": "WILD BAY KOMBUCHA MANGO PASSION 330ML",
+      "manufacturer": "Wild Bay Booch Co",
+      "unit": "330ml",
+      "case_qty": 12,
+      "trade_price_eur": 22.8,
+      "cat": "Soft Drinks"
+    },
+    {
+      "id": "DW-72",
+      "title": "KEOGHS CRISPS SMOKY RASHER 125G",
+      "manufacturer": "Keogh's Farm",
+      "unit": "125g",
+      "case_qty": 12,
+      "trade_price_eur": 19.2,
+      "cat": "Snacks"
+    },
+    {
+      "id": "DW-73",
+      "title": "CLONAKILTY BLACK PUDDING SLICES 200G",
+      "manufacturer": "Clonakilty Food Co",
+      "unit": "200g",
+      "case_qty": 10,
+      "trade_price_eur": 21.5,
+      "cat": "Chilled Meat"
+    }
+  ]
+}
